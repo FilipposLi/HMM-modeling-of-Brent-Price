@@ -1,0 +1,15 @@
+THREE-STATE HMM FIGURE GENERATION SUMMARY
+=========================================
+
+Observations: 2833 
+First date: 2015-01-05 
+Last date: 2026-02-27 
+
+Figures generated:
+1. 11H_smoothed_state_probabilities.png
+2. 11H_most_likely_volatility_regime.png
+3. 11H_high_volatility_probability.png
+
+Resolution: 300 dpi
+Background: White
+Colours: Blue, green and orange-red
